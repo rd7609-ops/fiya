@@ -1,0 +1,32 @@
+[
+  {
+    "role": "Data Scientist",
+    "description": "Analyze data to extract insights using statistics, machine learning, and visualization.",
+    "skills": ["python", "statistics", "machine learning", "sql", "data visualization"],
+    "tools": ["pandas", "numpy", "scikit-learn", "matplotlib"],
+    "courses": [
+      "Machine Learning by Andrew Ng",
+      "Data Science with Python (Coursera)"
+    ]
+  },
+  {
+    "role": "Machine Learning Engineer",
+    "description": "Build, deploy, and optimize machine learning models in production systems.",
+    "skills": ["python", "machine learning", "deep learning", "model deployment"],
+    "tools": ["tensorflow", "pytorch", "docker"],
+    "courses": [
+      "Deep Learning Specialization",
+      "MLOps Fundamentals"
+    ]
+  },
+  {
+    "role": "Web Developer",
+    "description": "Design and develop responsive web applications.",
+    "skills": ["html", "css", "javascript", "react", "backend development"],
+    "tools": ["react", "node.js", "django"],
+    "courses": [
+      "Full Stack Web Development",
+      "React for Beginners"
+    ]
+  }
+]
